@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101e32" />
+  <meta name="description" content="NGYAMSO provides door-to-door home repair, maintenance and construction services in Thimphu, Bhutan." />
+  <title>NGYAMSO | Your Home, Our Responsibility</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="toast" class="toast" role="status"></div>
+  <header class="topbar">
+    <a class="brand" href="#" data-view="home"><span class="brand-mark">N</span><span>NGYAMSO<small>HOME SERVICES</small></span></a>
+    <nav id="main-nav" class="nav">
+      <a href="#services" data-view="home">Services</a>
+      <a href="#about" data-view="home">About</a>
+      <a href="#contact" data-view="home">Contact</a>
+    </nav>
+    <div class="top-actions" id="top-actions">
+      <button class="btn btn-outline" data-action="show-login">Log in</button>
+      <button class="btn btn-primary" data-action="show-signup">Get started</button>
+    </div>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section id="home-view" class="view active">
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="dot"></span> THIMPHU, BHUTAN</span>
+          <h1>Your home.<br><em>Our responsibility.</em></h1>
+          <p>From everyday repairs to home improvements, get trusted help delivered right to your doorstep.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-large" data-action="book">Book a service <span>→</span></button>
+            <a class="btn btn-light btn-large" href="#services">Explore services</a>
+          </div>
+          <div class="trust-line"><span>✓</span> Convenient door-to-door service <span>✓</span> Easy online booking</div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-circle"></div>
+          <div class="tool-card tool-card-one">🔧 <span>Repairs made simple</span></div>
+          <div class="tool-card tool-card-two">🏠 <span>Right at your doorstep</span></div>
+          <div class="hero-house">⌂</div>
+          <div class="hero-label">ONE PLACE FOR HOME CARE</div>
+        </div>
+      </section>
+
+      <section class="section services-section" id="services">
+        <div class="section-heading">
+          <div><span class="eyebrow">WHAT WE DO</span><h2>Services that make life easier.</h2></div>
+          <p>Tell us what needs fixing. We’ll help you take the next step.</p>
+        </div>
+        <div class="service-grid" id="service-grid"></div>
+      </section>
+
+      <section class="why-section" id="about">
+        <div><span class="eyebrow eyebrow-light">WHY NGYAMSO</span><h2>Reliable help,<br>without the hassle.</h2></div>
+        <div class="why-copy"><p>NGYAMSO is a Thimphu-based door-to-door repair, maintenance and construction service. We make it easier to request help, explain the work, share your location and follow your booking online.</p><p>Our focus is convenience, clear communication and quality workmanship.</p><button class="btn btn-primary" data-action="book">Request a service →</button></div>
+      </section>
+
+      <section class="section steps-section">
+        <div class="section-heading"><div><span class="eyebrow">HOW IT WORKS</span><h2>Four simple steps.</h2></div></div>
+        <div class="steps-grid">
+          <article><b>01</b><h3>Choose a service</h3><p>Select the type of repair or work you need.</p></article>
+          <article><b>02</b><h3>Share the details</h3><p>Describe the issue and upload photos.</p></article>
+          <article><b>03</b><h3>Send your location</h3><p>Share GPS coordinates or enter your address.</p></article>
+          <article><b>04</b><h3>Submit payment proof</h3><p>Transfer to the business account, enter the RRNO and upload your receipt.</p></article>
+        </div>
+      </section>
+      <section class="contact-strip" id="contact"><div><span class="eyebrow eyebrow-light">NEED A HAND?</span><h2>Let’s get it fixed.</h2><p>Contact NGYAMSO in Thimphu, Bhutan.</p></div><a class="btn btn-light btn-large" href="tel:17437081">Call 17437081</a></section>
+    </section>
+
+    <section id="auth-view" class="view auth-view">
+      <div class="auth-aside"><span class="brand brand-invert"><span class="brand-mark">N</span><span>NGYAMSO<small>HOME SERVICES</small></span></span><h2>Make home care<br>one less worry.</h2><p>Book repairs, share your location and keep track of your service requests.</p></div>
+      <div class="auth-panel">
+        <button class="back-link" data-action="home">← Back to home</button>
+        <div id="login-form-wrap">
+          <span class="eyebrow">WELCOME BACK</span><h2>Log in to NGYAMSO</h2><p class="muted">Access your bookings and service updates.</p>
+          <form id="login-form" class="form">
+            <label>Email address<input type="email" name="email" placeholder="you@example.com" required></label>
+            <label>Password<input type="password" name="password" placeholder="Your password" required minlength="6"></label>
+            <button class="btn btn-primary btn-full" type="submit">Log in</button>
+          </form>
+          <p class="switch-auth">New to NGYAMSO? <button data-action="show-signup">Create an account</button></p>
+        </div>
+        <div id="signup-form-wrap" hidden>
+          <span class="eyebrow">JOIN NGYAMSO</span><h2>Create your account</h2><p class="muted">A few details to get started.</p>
+          <form id="signup-form" class="form">
+            <label>Full name<input name="full_name" required placeholder="Your full name"></label>
+            <label>Mobile number<input name="phone" required placeholder="e.g. 17XXXXXX"></label>
+            <label>Email address<input type="email" name="email" required placeholder="you@example.com"></label>
+            <label>Password<input type="password" name="password" required minlength="6" placeholder="At least 6 characters"></label>
+            <button class="btn btn-primary btn-full" type="submit">Create account</button>
+          </form>
+          <p class="switch-auth">Already registered? <button data-action="show-login">Log in</button></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="app-view" class="view app-view">
+      <aside class="sidebar">
+        <a class="brand" href="#" data-view="app"><span class="brand-mark">N</span><span>NGYAMSO<small>MY ACCOUNT</small></span></a>
+        <div class="side-label">MENU</div>
+        <button class="side-link selected" data-tab="overview">▦ <span>Overview</span></button>
+        <button class="side-link" data-tab="book">＋ <span>Book a service</span></button>
+        <button class="side-link" data-tab="bookings">▤ <span>My bookings</span></button>
+        <button class="side-link admin-only" data-tab="admin" hidden>⚙ <span>Admin panel</span></button>
+        <div class="sidebar-bottom"><div class="user-chip"><span class="avatar" id="user-avatar">N</span><div><b id="side-user-name">Customer</b><small id="side-user-email"></small></div></div><button class="side-link" data-action="logout">↪ <span>Log out</span></button></div>
+      </aside>
+      <div class="app-main">
+        <div class="mobile-app-head"><b>NGYAMSO</b><button data-action="logout">Log out</button></div>
+        <section class="tab-panel active" id="tab-overview">
+          <div class="app-heading"><div><span class="eyebrow">CUSTOMER DASHBOARD</span><h1 id="welcome-heading">Welcome back.</h1><p class="muted">Here’s what’s happening with your services.</p></div><button class="btn btn-primary" data-tab="book">＋ Book a service</button></div>
+          <div class="stat-grid"><article class="stat-card"><span>Total bookings</span><b id="stat-total">0</b><small>All requests</small></article><article class="stat-card"><span>Pending</span><b id="stat-pending">0</b><small>Awaiting action</small></article><article class="stat-card"><span>Confirmed</span><b id="stat-confirmed">0</b><small>Scheduled services</small></article><article class="stat-card"><span>Completed</span><b id="stat-completed">0</b><small>Finished jobs</small></article></div>
+          <div class="content-card"><div class="card-heading"><div><h3>Recent bookings</h3><p>Your latest service requests</p></div><button class="text-button" data-tab="bookings">View all →</button></div><div id="recent-bookings" class="table-wrap"><p class="empty-state">Your bookings will appear here.</p></div></div>
+          <div class="promo-card"><div><span class="eyebrow eyebrow-light">NEED SOMETHING FIXED?</span><h2>We’re one booking away.</h2><p>Choose a service and tell us what you need.</p></div><button class="btn btn-light" data-tab="book">Book now →</button></div>
+        </section>
+
+        <section class="tab-panel" id="tab-book">
+          <div class="app-heading"><div><span class="eyebrow">SERVICE REQUEST</span><h1>Book a service</h1><p class="muted">Share the details so our team can review your request.</p></div></div>
+          <form id="booking-form" class="content-card form booking-form">
+            <div class="form-section-title"><span>01</span><div><h3>What do you need?</h3><p>Select a service and describe the work.</p></div></div>
+            <div class="form-grid">
+              <label>Service category<select name="service" id="booking-service" required><option value="">Choose a service</option></select></label>
+              <label>Preferred date<input type="date" name="preferred_date" id="preferred-date" required></label>
+              <label class="full">Describe the problem<textarea name="description" rows="4" required placeholder="Tell us what needs to be repaired, installed or built..."></textarea></label>
+              <label class="full">Upload photos (up to 5)<input type="file" name="photos" id="booking-photos" accept="image/*" multiple><small class="hint">Clear photos help us understand the work required. Maximum 5 images, 5 MB each.</small></label>
+            </div>
+            <div class="form-section-title"><span>02</span><div><h3>Where is the work?</h3><p>Share your location or enter your address.</p></div></div>
+            <div class="form-grid">
+              <label class="full">Address / area<input name="address" required placeholder="House number, building, area, Thimphu"></label>
+              <label class="full">Landmark or directions<input name="directions" placeholder="Nearby landmark or directions for our team"></label>
+              <input type="hidden" name="latitude" id="latitude"><input type="hidden" name="longitude" id="longitude">
+              <div class="full location-box"><div><b>Share your GPS location</b><p class="muted">Your browser will ask for permission to access your location.</p><p id="gps-status" class="gps-status">No GPS location added yet.</p></div><button class="btn btn-outline" type="button" id="get-location">◎ Use my location</button></div>
+              <label>Preferred time<select name="preferred_time"><option>Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+              <label>Urgency<select name="urgency"><option>Normal</option><option>Urgent</option></select></label>
+            </div>
+            <div class="form-section-title"><span>03</span><div><h3>Review and submit</h3><p>Our team will review the request and contact you about the estimate and payment.</p></div></div>
+            <div class="notice">Submitting a request does not guarantee an appointment. NGYAMSO will contact you to confirm availability, scope and price before payment.</div>
+            <button class="btn btn-primary btn-large" type="submit">Submit service request →</button>
+          </form>
+        </section>
+
+        <section class="tab-panel" id="tab-bookings">
+          <div class="app-heading"><div><span class="eyebrow">YOUR ACTIVITY</span><h1>My bookings</h1><p class="muted">Track your service requests and payment status.</p></div><button class="btn btn-primary" data-tab="book">＋ New booking</button></div>
+          <div class="content-card"><div id="all-bookings" class="table-wrap"><p class="empty-state">Loading bookings...</p></div></div>
+        </section>
+
+        <section class="tab-panel" id="tab-admin">
+          <div class="app-heading"><div><span class="eyebrow">BUSINESS MANAGEMENT</span><h1>Admin panel</h1><p class="muted">Review service requests and payment evidence.</p></div></div>
+          <div class="notice">Only accounts granted the administrator role in Supabase can access this panel.</div>
+          <div class="content-card"><div id="admin-bookings" class="table-wrap">Loading requests...</div></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand brand-invert" href="#"><span class="brand-mark">N</span><span>NGYAMSO<small>HOME SERVICES</small></span></a><p>Your Home, Our Responsibility.</p><div><a href="tel:17437081">17437081</a><span>Thimphu, Bhutan</span></div><small>© <span id="year"></span> NGYAMSO. All rights reserved.</small></footer>
+
+  <dialog id="payment-dialog" class="modal">
+    <form id="payment-form" method="dialog">
+      <button class="modal-close" type="button" data-action="close-payment">×</button>
+      <span class="eyebrow">PAYMENT SUBMISSION</span><h2>Submit your transfer details</h2>
+      <p class="muted">Transfer to the official NGYAMSO account, then enter the RRNO and upload your transaction screenshot.</p>
+      <div class="bank-details"><b>NGYAMSO BANK DETAILS</b><p>Bank: <strong id="bank-name-display">[Add bank name]</strong></p><p>Account name: <strong>NGYAMSO</strong></p><p>Account number: <strong id="account-number-display">[Add account number]</strong></p><small>Confirm the account details with NGYAMSO before transferring.</small></div>
+      <input type="hidden" name="booking_id" id="payment-booking-id">
+      <label>Amount transferred (Nu.)<input type="number" name="amount" min="1" step="0.01" required></label>
+      <label>RRNO / Remittance Reference Number<input name="rrno" required placeholder="Enter the RRNO shown on your receipt"></label>
+      <label>Transaction date<input type="date" name="transaction_date" required></label>
+      <label>Transaction screenshot<input type="file" name="evidence" id="payment-evidence" accept="image/*" required><small class="hint">Upload a clear screenshot showing the successful transfer.</small></label>
+      <p class="notice">Payment status remains pending until NGYAMSO verifies the RRNO and transaction evidence. Do not upload passwords, PINs or OTPs.</p>
+      <button class="btn btn-primary btn-full" type="submit">Submit payment evidence</button>
+    </form>
+  </dialog>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
