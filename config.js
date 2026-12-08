@@ -2,11 +2,11 @@
 // NGYAMSO WEBSITE CONFIGURATION
 
 // Supabase database connection
-export const SUPABASE_URL = "PASTE_YOUR_PROJECT_URL_HERE";
+export const SUPABASE_URL = "https://unummlkgybrercajituc.supabase.co";
 
-export const SUPABASE_ANON_KEY = "PASTE_YOUR_PUBLISHABLE_KEY_HERE";
+export const SUPABASE_ANON_KEY = "sb_publishable_CD7iFynpT6Sbo_pJx--XLQ_Azqfn18Y";
 
 // NGYAMSO BANK PAYMENT DETAILS
-export const BANK_NAME = "YOUR_BANK_NAME";
+export const BANK_NAME = "BHUTAN_NATIONAL_BANK";
 
-export const BANK_ACCOUNT_NUMBER = "YOUR_ACCOUNT_NUMBER";
+export const BANK_ACCOUNT_NUMBER = "650378291";
